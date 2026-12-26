@@ -1,5 +1,5 @@
 // Quality Assurance — entry for u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf.
-// The robot pleads inspection, not appetite, and convicts itself.
+// The robot pleads inspection rather than appetite, and convicts itself.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
