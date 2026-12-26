@@ -1,6 +1,6 @@
 // Quality Assurance — entry for u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf.
 // The accused robot insists it was inspecting, not snacking —
-// a defence that rather gives the game away.
+// a defence that rather gives the whole game away.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
