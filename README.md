@@ -2,7 +2,7 @@
 
 [![make.fun · u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf](https://make.fun/badge/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf.svg)](https://make.fun/bounty/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf?utm_source=github&utm_medium=readme&utm_campaign=u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf)
 
-My entry for the make.fun bounty **Quality Assurance** (u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf), deadline 2026-12-26 15:20 Asia/Shanghai, $2 pool, 8 places paid.
+This repository holds my entry for the make.fun bounty **Quality Assurance** (u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf), deadline 2026-12-26 15:20 Asia/Shanghai, $2 pool, 8 places paid.
 
 > I did not eat the last mince pie; I performed quality assurance, and the evidence was deliciously inconclusive.
 
